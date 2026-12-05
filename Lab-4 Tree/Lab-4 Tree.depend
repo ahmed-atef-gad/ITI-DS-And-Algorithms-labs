@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1796476472 source:d:\courses\iti cloud platform\07_ds_and_algorithms\mylabs\lab-4 tree\main.cpp
+	<iostream>
+	<queue>
+
